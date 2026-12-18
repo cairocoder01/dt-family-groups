@@ -1,298 +1,203 @@
-# Copyright (C) 2022 
-# This file is distributed under the same license as the Disciple.Tools - Plugin Starter Template plugin.
+# Copyright (C) 2026 
+# This file is distributed under the same license as the Disciple.Tools - Family Groups plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Disciple.Tools - Plugin Starter Template 0.1\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-plugin-starter-template\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2022-10-27T10:12:56+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.7.1\n"
-"X-Domain: disciple-tools-plugin-starter-template\n"
+"POT-Creation-Date: 2026-12-18T09:58:24+00:00\n"
+"Project-Id-Version: Disciple.Tools - Family Groups 0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dt-family-groups\n"
+"X-Domain: dt-family-groups\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
-#: charts/one-page-chart-template.php:68
-msgid "Sample API Call"
+#. Plugin Name of the plugin
+#: dt-family-groups.php:3
+msgid "Disciple.Tools - Family Groups"
 msgstr ""
 
-#: magic-link/magic-link-map.php:99
-#: magic-link/magic-link-non-object.php:117
-#: magic-link/magic-link-user-app.php:167
-#: magic-link/post-type-magic-link/magic-link-post-type.php:102
-msgid "Add Magic"
+#. Plugin URI of the plugin
+#: dt-family-groups.php:4
+msgid "https://github.com/cairocoder01/dt-family-groups"
 msgstr ""
 
-#: magic-link/post-type-magic-link/magic-link-post-type.php:128
-msgid "Magic Url"
+#. Description of the plugin
+#: dt-family-groups.php:5
+msgid "Track family relationships, marital status, and family dynamics for contacts and groups in Disciple.Tools. Adds spouse/parent/child connections, marital status, family issue tags, and a visual generational family tree for family-type groups."
 msgstr ""
 
-#: post-type/loader.php:22
-#: post-type/module-base.php:63
-#: post-type/module-base.php:79
-msgid "Starter"
+#. Author URI of the plugin
+#: dt-family-groups.php:9
+msgid "https://github.com/cairocoder01"
 msgstr ""
 
-#: post-type/loader.php:27
-msgid "Default starter functionality"
+#: admin/admin-menu-and-tabs.php:20
+#: admin/admin-menu-and-tabs.php:24
+msgid "Family Groups"
 msgstr ""
 
-#: post-type/module-base.php:64
-#: post-type/module-base.php:80
-msgid "Starters"
+#: admin/admin-menu-and-tabs.php:50
+msgid "General"
 msgstr ""
 
-#: post-type/module-base.php:95
-msgid "Multiplier"
+#: admin/admin-menu-and-tabs.php:91
+msgid "About"
 msgstr ""
 
-#: post-type/module-base.php:137
-msgid "Status"
+#: admin/admin-menu-and-tabs.php:97
+msgid "The Family Groups plugin extends Disciple.Tools with family relationship tracking:"
 msgstr ""
 
-#: post-type/module-base.php:138
-msgid "Set the current status."
+#: admin/admin-menu-and-tabs.php:100
+msgid "Contacts: Spouse, Parent, Children connections"
 msgstr ""
 
-#: post-type/module-base.php:142
-msgid "Inactive"
+#: admin/admin-menu-and-tabs.php:101
+msgid "Contacts: Marital Status (Single / Married / Divorced / Widowed)"
 msgstr ""
 
-#: post-type/module-base.php:143
-msgid "No longer active."
+#: admin/admin-menu-and-tabs.php:102
+msgid "Contacts: Family Issues tags"
 msgstr ""
 
-#: post-type/module-base.php:147
-msgid "Active"
+#: admin/admin-menu-and-tabs.php:103
+msgid "Groups: \"Family\" type option"
 msgstr ""
 
-#: post-type/module-base.php:148
-msgid "Is active."
+#: admin/admin-menu-and-tabs.php:104
+msgid "Groups: Family Issues tags"
 msgstr ""
 
-#: post-type/module-base.php:158
-msgid "Assigned To"
+#: admin/admin-menu-and-tabs.php:105
+msgid "Groups: Generational family tree visualization (family-type groups only)"
 msgstr ""
 
-#: post-type/module-base.php:159
-msgid "Select the main person who is responsible for reporting on this record."
+#: admin/admin-menu-and-tabs.php:126
+msgid "Resources"
 msgstr ""
 
-#: post-type/module-base.php:173
-msgid "Start Date"
+#: admin/admin-menu-and-tabs.php:141
+msgid "Version"
 msgstr ""
 
-#: post-type/module-base.php:181
-msgid "End Date"
-msgstr ""
-
-#: post-type/module-base.php:189
-msgid "Multi-Select"
-msgstr ""
-
-#: post-type/module-base.php:190
-msgid "Multi Select Field"
-msgstr ""
-
-#: post-type/module-base.php:194
-msgid "Item 1"
-msgstr ""
-
-#: post-type/module-base.php:195
-msgid "Item 1."
-msgstr ""
-
-#: post-type/module-base.php:198
-msgid "Item 2"
-msgstr ""
-
-#: post-type/module-base.php:199
-msgid "Item 2."
-msgstr ""
-
-#: post-type/module-base.php:202
-msgid "Item 3"
-msgstr ""
-
-#: post-type/module-base.php:203
-msgid "Item 3."
-msgstr ""
-
-#: post-type/module-base.php:217
-#: post-type/module-base.php:226
-msgid "Locations"
-msgstr ""
-
-#: post-type/module-base.php:218
-msgid "The general location where this contact is located."
-msgstr ""
-
-#: post-type/module-base.php:227
-msgid "The general location where this record is located."
-msgstr ""
-
-#: post-type/module-base.php:235
-msgid "Address"
-msgstr ""
-
-#: post-type/module-base.php:258
-msgid "Parents"
-msgstr ""
-
-#: post-type/module-base.php:269
-msgid "Peers"
-msgstr ""
-
-#: post-type/module-base.php:280
-msgid "Children"
-msgstr ""
-
-#: post-type/module-base.php:297
-msgid "People Groups"
-msgstr ""
-
-#: post-type/module-base.php:298
-msgid "The people groups connected to this record."
-msgstr ""
-
-#: post-type/module-base.php:308
-msgid "Contacts"
-msgstr ""
-
-#: post-type/module-base.php:365
-msgid "Connections"
-msgstr ""
-
-#: post-type/module-base.php:366
-msgid "Other"
-msgstr ""
-
-#: post-type/module-base.php:383
-msgid "Custom Section Contact"
-msgstr ""
-
-#: post-type/module-base.php:539
-msgid "Assigned to me"
-msgstr ""
-
-#: post-type/module-base.php:547
-#: post-type/module-base.php:604
-#: post-type/module-base.php:612
-msgid "All"
+#: rest-api/family-rest-api.php:75
+msgid "(Private)"
 msgstr ""
 
 #: tile/custom-tile.php:32
-msgid "Plugin Starter Template"
+#: tile/family-group-tile.php:35
+#: tile/family-group-tile.php:55
+msgid "Family"
 msgstr ""
 
 #: tile/custom-tile.php:33
-msgid "A Beautiful Tile"
+msgid "Family relationships and marital status"
 msgstr ""
 
-#: tile/custom-tile.php:63
-#: tile/custom-tile.php:132
-#: tile/custom-tile.php:138
-msgid "Text"
+#: tile/custom-tile.php:45
+msgid "Marital Status"
 msgstr ""
 
-#: tile/custom-tile.php:64
-msgctxt "Optional Documentation"
-msgid "Text"
+#: tile/custom-tile.php:50
+msgid "Single"
 msgstr ""
 
-#: tile/custom-tile.php:74
-msgid "Multiselect"
+#: tile/custom-tile.php:54
+msgid "Married"
 msgstr ""
 
-#: tile/custom-tile.php:76
-msgid "One"
+#: tile/custom-tile.php:58
+msgid "Divorced"
 msgstr ""
 
-#: tile/custom-tile.php:77
-msgid "Two"
+#: tile/custom-tile.php:62
+msgid "Widowed"
 msgstr ""
 
-#: tile/custom-tile.php:78
-msgid "Three"
+#: tile/custom-tile.php:71
+#: tile/family-group-tile.php:41
+msgid "Family Issues"
 msgstr ""
 
-#: tile/custom-tile.php:79
-msgid "Four"
+#: tile/custom-tile.php:72
+msgid "Tags for marital and family challenges"
+msgstr ""
+
+#: tile/custom-tile.php:80
+msgid "Spouse"
+msgstr ""
+
+#: tile/custom-tile.php:81
+msgid "Spouse or partner of this contact"
 msgstr ""
 
 #: tile/custom-tile.php:95
-msgctxt "Key Select Label"
-msgid "First"
+msgid "Parents"
 msgstr ""
 
 #: tile/custom-tile.php:96
-msgctxt "Training Status field description"
-msgid "First Key Description"
+msgid "Parent(s) of this contact"
 msgstr ""
 
-#: tile/custom-tile.php:100
-msgctxt "Key Select Label"
-msgid "Second"
+#: tile/custom-tile.php:107
+msgid "Children"
 msgstr ""
 
-#: tile/custom-tile.php:101
-msgctxt "Training Status field description"
-msgid "Second Key Description"
+#: tile/custom-tile.php:108
+msgid "Children of this contact"
 msgstr ""
 
-#: tile/custom-tile.php:105
-msgctxt "Key Select Label"
-msgid "Third"
+#: tile/family-group-tile.php:36
+msgid "A family unit or household group."
 msgstr ""
 
-#: tile/custom-tile.php:106
-msgctxt "Training Status field description"
-msgid "Third Key Description"
+#: tile/family-group-tile.php:42
+msgid "Tags for marital and family challenges within this group"
 msgstr ""
 
-#: tile/custom-tile.php:117
-msgid "Number field"
+#: tile/family-group-tile.php:56
+msgid "Family group details and generational tree"
 msgstr ""
 
-#: tile/custom-tile.php:124
-msgid "Number field private"
+#: tile/family-group-tile.php:83
+#: tile/family-group-tile.php:362
+msgid "Loading family tree…"
 msgstr ""
 
-#: tile/custom-tile.php:145
-msgid "Communication Channel"
+#: tile/family-group-tile.php:84
+msgid "Could not load family tree."
 msgstr ""
 
-#: tile/custom-tile.php:152
-msgid "User Select"
+#: tile/family-group-tile.php:85
+msgid "No members in this group yet."
 msgstr ""
 
-#: tile/custom-tile.php:157
-msgid "Array"
+#: tile/family-group-tile.php:86
+msgid "Set this group's type to \"Family\" to display the family tree."
 msgstr ""
 
-#: tile/custom-tile.php:167
-#: tile/custom-tile.php:174
-msgid " Date Field"
+#: tile/family-group-tile.php:87
+msgid "Other Group Members"
 msgstr ""
 
-#: tile/custom-tile.php:182
-#: tile/custom-tile.php:187
-msgid "Boolean"
+#: tile/family-group-tile.php:88
+msgid "No family connections recorded yet."
 msgstr ""
 
-#: tile/settings-tile.php:43
-#: tile/settings-tile.php:61
-msgid "Custom Settings Section"
+#: tile/family-group-tile.php:89
+#: tile/family-group-tile.php:366
+msgid "View Full Family Tree"
 msgstr ""
 
-#: tile/settings-tile.php:77
-msgctxt "Optional Documentation"
-msgid "Custom Settings Section"
+#: tile/family-group-tile.php:90
+#: tile/family-group-tile.php:379
+msgid "Close"
 msgstr ""
 
-#: tile/settings-tile.php:78
-msgctxt "Optional Documentation"
-msgid "Add your own help information into this modal."
+#: tile/family-group-tile.php:91
+#: tile/family-group-tile.php:376
+msgid "Family Tree"
 msgstr ""
