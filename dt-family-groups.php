@@ -5,7 +5,7 @@
  * Description: Track family relationships, marital status, and family dynamics for contacts and groups in Disciple.Tools. Adds spouse/parent/child connections, marital status, family issue tags, and a visual generational family tree for family-type groups.
  * Text Domain: dt-family-groups
  * Domain Path: /languages
- * Version: 0.1
+ * Version: 0.1.1
  * Author URI: https://github.com/cairocoder01
  * GitHub Plugin URI: https://github.com/cairocoder01/dt-family-groups
  * Requires at least: 4.7.0
