@@ -14,7 +14,7 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v6
 
       - name: Build project
         run: |
@@ -22,8 +22,6 @@ jobs:
           cp -r dt-family-groups.php admin js languages rest-api tile version-control.json LICENSE SECURITY.md dt-family-groups/
           zip -r dt-family-groups.zip dt-family-groups
       - name: Create Release
-        uses: softprops/action-gh-release@v1
-        with:
-          files: dt-family-groups.zip
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release create "$GITHUB_REF_NAME" dt-family-groups.zip --title "Release $GITHUB_REF_NAME" --notes ""
